@@ -101,23 +101,6 @@ async def delete_document(document_id: str):
     return {"message": "Document deleted successfully"}
 
 
-@router.get("/documents/stats")
-async def get_document_stats():
-    """Get document statistics"""
-    service = get_document_service()
-    return await service.get_document_stats()
-
-
-@router.get("/documents/search")
-async def search_documents(
-    q: str = Query(..., description="Search query"),
-    limit: int = Query(50, ge=1, le=100)
-):
-    """Search documents by text"""
-    service = get_document_service()
-    return await service.search_documents(q, limit)
-
-
 @router.post("/scraping/start", response_model=ScrapingTask)
 async def start_scraping(task_data: ScrapingTaskCreate):
     """Start a scraping task"""
