@@ -26,6 +26,23 @@ async def create_document(document: DocumentCreate):
     return await service.create_document(document)
 
 
+@router.get("/documents/stats")
+async def get_document_stats():
+    """Get document statistics"""
+    service = get_document_service()
+    return await service.get_document_stats()
+
+
+@router.get("/documents/search")
+async def search_documents(
+    q: str = Query(..., description="Search query"),
+    limit: int = Query(50, ge=1, le=100)
+):
+    """Search documents by text"""
+    service = get_document_service()
+    return await service.search_documents(q, limit)
+
+
 @router.get("/documents", response_model=List[LegalDocument])
 async def list_documents(
     category: Optional[DocumentCategory] = Query(None),
