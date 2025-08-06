@@ -244,7 +244,7 @@ async def seed_database():
         count = await collection.count_documents({"category": category})
         print(f"   {category.value}: {count} documents")
     
-    await client.close()
+    client.close()
     print("\n🎉 Database seeding completed successfully!")
 
 if __name__ == "__main__":
