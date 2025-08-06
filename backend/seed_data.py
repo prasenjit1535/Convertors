@@ -206,7 +206,7 @@ async def seed_database():
                 metadata={"variation": i, "base_document": base_doc['title']}
             )
             
-            await collection.insert_one(variation_doc.dict())
+            await collection.insert_one(variation_doc.model_dump())
             
             # Save to repository
             category_dir = repo_base / variation_doc.category.value
