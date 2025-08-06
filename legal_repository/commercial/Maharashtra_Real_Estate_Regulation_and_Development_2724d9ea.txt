@@ -1,0 +1,11 @@
+Title: Maharashtra Real Estate (Regulation and Development) Rules, 2017 - Variation 13
+Description: Sample variation 13 of Rules framed under the Real Estate (Regulation and Development) Act, 2016 for Maharashtra
+Source: DocumentSource.MAHARERA
+Type: DocumentType.RULE
+Category: DocumentCategory.COMMERCIAL
+Keywords: RERA, real estate, development, regulation, builder
+Created: 2025-08-06 10:39:31.234058
+
+======================================================================
+
+This is sample variation 13 of These rules provide detailed procedures for registration of real estate projects, registration of agents, functioning of the Real Estate Regulatory Authority, and appellate tribunal under the RERA Act.

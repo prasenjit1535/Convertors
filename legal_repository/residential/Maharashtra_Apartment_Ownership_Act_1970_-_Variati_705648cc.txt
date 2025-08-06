@@ -1,0 +1,11 @@
+Title: Maharashtra Apartment Ownership Act, 1970 - Variation 40
+Description: Sample variation 40 of Act providing for ownership of apartments in multi-storied buildings and related matters
+Source: DocumentSource.REVENUE_DEPARTMENT
+Type: DocumentType.STATUTE
+Category: DocumentCategory.RESIDENTIAL
+Keywords: apartment, ownership, society, residential
+Created: 2025-08-06 10:39:31.476860
+
+======================================================================
+
+This is sample variation 40 of This Act provides for the ownership of individual apartments in multi-storied buildings and the ownership in common of the common areas and facilities by the owners of such apartments, and for matters connected therewith.

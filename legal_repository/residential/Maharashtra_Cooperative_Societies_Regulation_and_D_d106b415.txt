@@ -1,0 +1,11 @@
+Title: Maharashtra Cooperative Societies (Regulation and Development) Rules, 2024
+Description: Rules for regulation and development of cooperative housing societies
+Source: DocumentSource.REVENUE_DEPARTMENT
+Type: DocumentType.RULE
+Category: DocumentCategory.RESIDENTIAL
+Keywords: cooperative society, housing, regulation, bylaws
+Created: 2025-08-06 10:39:31.127857
+
+======================================================================
+
+Rules governing the formation, management, and development of cooperative housing societies in Maharashtra, including provisions for redevelopment and self-redevelopment.

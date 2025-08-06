@@ -1,0 +1,11 @@
+Title: Pune High Court Judgment - Property Dispute Case
+Description: Landmark judgment on property inheritance and succession rights
+Source: DocumentSource.HIGH_COURT
+Type: DocumentType.JUDGMENT
+Category: DocumentCategory.RESIDENTIAL
+Keywords: inheritance, succession, property rights, judgment
+Created: 2025-08-06 10:39:31.132635
+
+======================================================================
+
+High Court judgment clarifying inheritance rights in joint family property and succession laws applicable to residential property in Maharashtra.

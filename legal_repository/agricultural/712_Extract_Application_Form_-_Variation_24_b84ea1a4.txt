@@ -1,0 +1,11 @@
+Title: 7/12 Extract Application Form - Variation 24
+Description: Sample variation 24 of Standard form for applying for 7/12 extract (Satbara) from Mahabhulekh portal
+Source: DocumentSource.MAHABHULEKH
+Type: DocumentType.FORM
+Category: DocumentCategory.AGRICULTURAL
+Keywords: 7/12, satbara, land records, extract
+Created: 2025-08-06 10:39:31.331479
+
+======================================================================
+
+This is sample variation 24 of Form for online application of 7/12 extract containing details of land ownership, survey numbers, area, classification, and other relevant land record information.
