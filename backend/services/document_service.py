@@ -146,11 +146,11 @@ class DocumentService:
     
     async def start_scraping_task(self, task_data: ScrapingTaskCreate) -> ScrapingTask:
         """Start a new scraping task"""
-        task = ScrapingTask(**task_data.dict())
+        task = ScrapingTask(**task_data.model_dump())
         task.started_at = datetime.utcnow()
         task.status = "running"
         
-        await self.scraping_collection.insert_one(task.dict())
+        await self.scraping_collection.insert_one(task.model_dump())
         
         # Start scraping in background (simplified for this implementation)
         try:
@@ -158,7 +158,7 @@ class DocumentService:
             
             # Save scraped documents
             for doc in documents:
-                await self.create_document(DocumentCreate(**doc.dict()))
+                await self.create_document(DocumentCreate(**doc.model_dump()))
                 
                 # Save file to repository if it has a source URL
                 if doc.source_url and doc.content_text:
@@ -177,7 +177,7 @@ class DocumentService:
         
         await self.scraping_collection.update_one(
             {"id": task.id},
-            {"$set": task.dict()}
+            {"$set": task.model_dump()}
         )
         
         return task
