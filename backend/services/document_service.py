@@ -30,9 +30,9 @@ class DocumentService:
     
     async def create_document(self, document_data: DocumentCreate) -> LegalDocument:
         """Create a new legal document"""
-        document = LegalDocument(**document_data.dict())
+        document = LegalDocument(**document_data.model_dump())
         
-        await self.collection.insert_one(document.dict())
+        await self.collection.insert_one(document.model_dump())
         return document
     
     async def get_document(self, document_id: str) -> Optional[LegalDocument]:
