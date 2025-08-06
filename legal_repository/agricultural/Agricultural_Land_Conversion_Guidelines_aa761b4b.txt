@@ -1,0 +1,11 @@
+Title: Agricultural Land Conversion Guidelines
+Description: Guidelines for conversion of agricultural land for non-agricultural purposes
+Source: DocumentSource.REVENUE_DEPARTMENT
+Type: DocumentType.NOTIFICATION
+Category: DocumentCategory.AGRICULTURAL
+Keywords: land conversion, agriculture, non-agricultural, permission
+Created: 2025-08-06 10:37:34.679466
+
+======================================================================
+
+Guidelines detailing the process, requirements, and fees for converting agricultural land for residential, commercial, or industrial purposes in Maharashtra.

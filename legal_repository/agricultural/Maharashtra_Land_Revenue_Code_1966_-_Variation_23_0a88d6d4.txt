@@ -1,0 +1,11 @@
+Title: Maharashtra Land Revenue Code, 1966 - Variation 23
+Description: Sample variation 23 of Comprehensive code governing land revenue matters, land records, and property transactions in Maharashtra
+Source: DocumentSource.REVENUE_DEPARTMENT
+Type: DocumentType.STATUTE
+Category: DocumentCategory.AGRICULTURAL
+Keywords: land revenue, property, agriculture, survey, settlement
+Created: 2025-08-06 10:37:34.855626
+
+======================================================================
+
+This is sample variation 23 of The Maharashtra Land Revenue Code, 1966 is a comprehensive legislation that governs land revenue administration in the state. It covers matters related to land records, survey and settlement operations, collection of land revenue, and various aspects of property rights in agricultural land.

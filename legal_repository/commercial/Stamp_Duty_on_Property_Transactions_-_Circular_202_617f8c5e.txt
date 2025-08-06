@@ -1,0 +1,11 @@
+Title: Stamp Duty on Property Transactions - Circular 2025 - Variation 4
+Description: Sample variation 4 of Updated stamp duty rates and procedures for property registration in Maharashtra
+Source: DocumentSource.IGR_MAHARASHTRA
+Type: DocumentType.CIRCULAR
+Category: DocumentCategory.COMMERCIAL
+Keywords: stamp duty, registration, property, rates
+Created: 2025-08-06 10:37:34.709412
+
+======================================================================
+
+This is sample variation 4 of This circular updates the stamp duty rates for various types of property transactions effective from January 2025, including residential, commercial, and agricultural property transfers.

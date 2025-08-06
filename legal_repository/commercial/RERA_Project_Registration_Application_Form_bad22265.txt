@@ -1,0 +1,11 @@
+Title: RERA Project Registration Application Form
+Description: Standard form for real estate project registration under MahaRERA
+Source: DocumentSource.MAHARERA
+Type: DocumentType.FORM
+Category: DocumentCategory.COMMERCIAL
+Keywords: RERA registration, project, real estate, application
+Created: 2025-08-06 10:37:34.682367
+
+======================================================================
+
+Application form for registration of real estate projects under Maharashtra RERA, including required documents and information to be provided by promoters.

@@ -1,0 +1,11 @@
+Title: Property Registration Procedure Manual
+Description: Comprehensive manual detailing property registration procedures in Maharashtra
+Source: DocumentSource.IGR_MAHARASHTRA
+Type: DocumentType.NOTIFICATION
+Category: DocumentCategory.COMMERCIAL
+Keywords: registration, procedure, documents, fees
+Created: 2025-08-06 10:37:34.677917
+
+======================================================================
+
+Complete guide for property registration including required documents, fees structure, online procedures, and step-by-step process for different types of property transactions.
