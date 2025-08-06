@@ -154,7 +154,7 @@ async def seed_database():
         )
         
         # Insert into database
-        await collection.insert_one(document.dict())
+        await collection.insert_one(document.model_dump())
         
         # Save to file repository
         category_dir = repo_base / document.category.value
