@@ -83,7 +83,7 @@ class DocumentService:
     
     async def update_document(self, document_id: str, update_data: DocumentUpdate) -> Optional[LegalDocument]:
         """Update a document"""
-        update_dict = {k: v for k, v in update_data.dict().items() if v is not None}
+        update_dict = {k: v for k, v in update_data.model_dump().items() if v is not None}
         update_dict["updated_at"] = datetime.utcnow()
         
         result = await self.collection.update_one(
